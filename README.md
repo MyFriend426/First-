@@ -1,6 +1,14 @@
-# First-
+# My First GitHub Project
 
-this is first repo
+## About
+This is my first GitHub repository. I am learning how GitHub projects work.
 
-ma GitHub ko project ky liye seekna Chahta hon
-taki ma bhool Jany ky bad bi smj skhon ky ma Kahan tha
+## Purpose
+My goal is to learn:
+- Repository creation
+- README editing
+- Adding files
+- Saving changes
+
+## Status
+Learning in progress
